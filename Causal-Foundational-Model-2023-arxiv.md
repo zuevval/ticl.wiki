@@ -9,3 +9,4 @@ Inference and Attention](https://openreview.net/forum?id=TgeVptDYAt) (OpenReview
 
 - хотим сделать causally-aware Foundational Model
 - сложно придумать стратегию обучения без учителя для данных, где предполагаются причинно-следственные связи, т.к. основная информация, которую хотим предсказать, в основном в метке (например, treatment effect)
+- в этой статье - первый шаг к causally-aware Foundational Model: рассматриваем данные Treatment Effect
